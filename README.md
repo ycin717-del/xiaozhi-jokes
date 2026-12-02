@@ -11,6 +11,7 @@ https://raw.githubusercontent.com/ycin717-del/xiaozhi-jokes/main/jokes.json
 - `id`：唯一、不可重複使用（裝置用它記住講過哪些）
 - `age`：小＝6 歲、大＝10 歲、都＝都適合
 - 新增笑話：往 `jokes` 陣列尾端加，`id` 接著編號，並更新 `version`
+- 刪除笑話：直接移除該筆，留下的空號不補、不重新編號（id 只要唯一且遞增）
 
 ## 寶可夢圖鑑（pokedex/）
 
